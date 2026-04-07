@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Existing Button (UNCHANGED) -->
+    <Button
+        android:id="@+id/btnGenerateReport"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Generate Soil Report"
+        android:backgroundTint="@color/black"/>
+
+    <!-- New Button for Weather -->
+    <Button
+        android:id="@+id/btnCheckWeather"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Check Weather"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/black"/>
+
+</LinearLayout>

@@ -1,0 +1,233 @@
+<resources>
+    <string name="app_name">KrishiSetu</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_register">RegisterActivity</string>
+    <string name="title_activity_user_dashboard">UserDashboardActivity</string>
+    <string name="title_activity_admin_dashboard">AdminDashboardActivity</string>
+    <string name="title_activity_soil_sample.kt">SoilSample.kt</string>
+    <string name="title_activity_soil_sample">SoilSample</string>
+    <string name="title_activity_report">ReportActivity</string>
+    <string name="title_activity_weather_api_helper">WeatherApiHelper</string>
+    <string name="title_activity_pdf_report_generator">PdfReportGenerator</string>
+
+    <string name="login_brand_title">Krishi Setu</string>
+    <string name="login_brand_subtitle">Smart farming companion</string>
+    <string name="login_welcome_title">Welcome Back</string>
+    <string name="login_welcome_desc">Manage field reports, get weather-led crop guidance, and keep every farm decision in one place.</string>
+    <string name="login_hero_image_desc">Abstract farming illustration</string>
+    <string name="login_panel_title">Sign in to continue</string>
+    <string name="login_panel_desc">Access your dashboard, soil reports, and personalized farming insights.</string>
+    <string name="email_label">Email</string>
+    <string name="email_hint">farmer@example.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="signing_in">Signing in...</string>
+    <string name="register_link">New to Krishi Setu? Create an account</string>
+    <string name="fields_cannot_be_empty">Fields cannot be empty</string>
+    <string name="login_failed">Login Failed: %1$s</string>
+    <string name="invalid_role">Invalid role</string>
+    <string name="error_fetching_role">Error fetching role</string>
+
+    <string name="register_brand_title">Farmer Registration</string>
+    <string name="register_brand_subtitle">Create your smart farming account</string>
+    <string name="register_welcome_title">Create Your Account</string>
+    <string name="register_welcome_desc">Register once to access soil analysis, weather-based crop guidance, and field reports from anywhere.</string>
+    <string name="register_hero_image_desc">Abstract register illustration</string>
+    <string name="register_panel_title">Set up your farmer profile</string>
+    <string name="register_panel_desc">We use these details to personalize reports and crop recommendations.</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="full_name_hint">Enter your full name</string>
+    <string name="phone_number_label">Phone Number</string>
+    <string name="phone_number_hint">Enter phone number</string>
+    <string name="village_label">Village / Location</string>
+    <string name="village_hint">Enter village or location</string>
+    <string name="create_password_hint">Create a password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="confirm_password_hint">Re-enter your password</string>
+    <string name="create_account">Create Account</string>
+    <string name="creating_account">Creating Account...</string>
+    <string name="login_link">Already have an account? Sign in</string>
+    <string name="all_fields_required">All fields are required</string>
+    <string name="password_min_length">Password must be at least 6 characters</string>
+    <string name="passwords_do_not_match">Passwords do not match</string>
+    <string name="registered_successfully">Registered Successfully</string>
+    <string name="firestore_error">Firestore Error: %1$s</string>
+    <string name="auth_error">Auth Error: %1$s</string>
+
+    <string name="admin_dashboard_title">Admin Dashboard</string>
+    <string name="logout">Logout</string>
+    <string name="welcome_user">Welcome User</string>
+    <string name="tap_to_view_soil_records">Tap to view soil records</string>
+    <string name="farmer_soil_records">Farmer Soil Records</string>
+    <string name="unknown_farmer">Unknown Farmer</string>
+
+    <string name="language_label">Language</string>
+    <string name="change_language">Change Language</string>
+    <string name="language_dialog_title">Choose Language</string>
+    <string name="language_english">English</string>
+    <string name="language_hindi">Hindi</string>
+    <string name="language_marathi">Marathi</string>
+
+    <string name="status_not_checked_yet">Not checked yet</string>
+    <string name="status_checking_connection">Checking connection...</string>
+    <string name="status_connected_successfully">Connected successfully!</string>
+    <string name="status_not_connected_wifi">Not connected to KrishiSetu Wi-Fi.</string>
+    <string name="welcome_title">KrishiSetu</string>
+    <string name="welcome_desc">Connect your field device, collect live soil values, and turn them into practical crop guidance.</string>
+    <string name="welcome_setup_desc">Connect to \'KrishiSetu-Setup\' on Wi-Fi. Keep mobile data on as well if you want live weather in the report screen.</string>
+    <string name="open_wifi_settings">Open Wi-Fi Settings</string>
+    <string name="checking">Checking...</string>
+    <string name="verify_connection">Verify Connection</string>
+
+    <string name="device_network_setup">Device Network Setup</string>
+    <string name="device_network_setup_desc">Enter the hotspot name and password that the KrishiSetu device should join.</string>
+    <string name="ssid_label">SSID</string>
+    <string name="submitting">Submitting...</string>
+    <string name="save_and_connect">Save &amp; Connect</string>
+    <string name="status_checking_device_status">Checking device status...</string>
+    <string name="status_device_already_connected">Device already connected, opening dashboard.</string>
+    <string name="status_submitting_credentials">Submitting credentials...</string>
+    <string name="status_device_returned">Device returned %1$d: %2$s</string>
+    <string name="status_device_joined_hotspot">Device joined hotspot! IP: %1$s</string>
+    <string name="status_device_joining_hotspot">Device joining hotspot...</string>
+    <string name="status_device_not_joined">Device not joined yet. Retrying...</string>
+    <string name="status_waiting_for_device">Waiting for device... (%1$s)</string>
+    <string name="status_no_response">no response</string>
+    <string name="status_connected_opening_dashboard">Connected, opening dashboard.</string>
+    <string name="status_connection_timeout">Connection timeout or failed.</string>
+    <string name="status_error">Error: %1$s</string>
+
+    <string name="dashboard_title">KrishiSetu Dashboard</string>
+    <string name="dashboard_subtitle">Live sensor values, soil interpretation, and crop recommendations in one field-ready view.</string>
+    <string name="weather_report">Weather &amp; Report</string>
+    <string name="back">Back</string>
+    <string name="device_status">Device status: %1$s</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_connected_esp">Connected to ESP</string>
+    <string name="soil_moisture">Soil Moisture</string>
+    <string name="soil_temperature">Soil Temperature</string>
+    <string name="last_sensor_update">Last sensor update: %1$s</string>
+    <string name="soil_color_analysis_title">Soil Color Analysis</string>
+    <string name="soil_color_analysis_desc">Upload a soil photo to classify the soil appearance and dataset soil type.</string>
+    <string name="soil_image_desc">Soil Image</string>
+    <string name="analyzing">Analyzing...</string>
+    <string name="analyze_soil">Analyze Soil</string>
+    <string name="clear">Clear</string>
+    <string name="invalid_image">Invalid Image</string>
+    <string name="upload_soil_photo_only">Please upload soil photo only</string>
+    <string name="analysis_failed">Analysis failed</string>
+    <string name="unknown_label">Unknown</string>
+    <string name="predicted_color">Predicted color</string>
+    <string name="color_confidence">Color confidence</string>
+    <string name="dataset_soil_type">Dataset soil type</string>
+    <string name="type_confidence">Type confidence</string>
+    <string name="upload_soil_image">Upload Soil Image</string>
+    <string name="npk_crop_title">NPK and Crop Recommendation</string>
+    <string name="npk_crop_desc">Step 1: predict NPK from temperature, moisture, and pH. Step 2: recommend crops from the displayed NPK values.</string>
+    <string name="temp_short">Temp</string>
+    <string name="moisture_short">Moisture</string>
+    <string name="ph_short">pH</string>
+    <string name="predict_npk">Predict NPK</string>
+    <string name="recommend_crops">Recommend Crops</string>
+    <string name="predict_npk_first">Predict NPK first so crop recommendations can be generated.</string>
+    <string name="crop_recommendation_ready">Crop recommendation ready.</string>
+    <string name="crop_recommendation_ready_sign_in">Crop recommendation ready. Sign in to sync this record to Firebase.</string>
+    <string name="crop_recommendation_ready_saved">Crop recommendation ready and saved to Firebase.</string>
+    <string name="crop_recommendation_sync_failed">Crop recommendation ready, but Firebase sync failed.</string>
+    <string name="npk_model_not_available">NPK model is not available on this build.</string>
+    <string name="npk_prediction_failed">NPK prediction failed. Please try again.</string>
+    <string name="run_prediction_to_generate_crop_guidance">Run a prediction to generate crop guidance.</string>
+    <string name="ph_paper_analysis_title">pH Paper Analysis</string>
+    <string name="ph_paper_analysis_desc">Upload the cropped pH strip image to estimate soil pH and refine crop selection.</string>
+    <string name="selected_image_desc">Selected Image</string>
+    <string name="analyze_ph">Analyze pH</string>
+    <string name="error_analyzing_image">Error analyzing image: %1$s</string>
+    <string name="invalid_ph_image">Invalid image - Please upload pH strip photo only</string>
+    <string name="estimated_ph">Estimated pH: %1$.1f</string>
+    <string name="soil_reaction">Soil reaction: %1$s</string>
+    <string name="acidic_to_neutral_to_basic">Acidic to neutral to basic</string>
+    <string name="upload_ph_paper_image">Upload pH Paper Image</string>
+    <string name="view_local_npk_history">View Local NPK History</string>
+
+    <string name="location_permission_needed">Location permission is needed for weather guidance</string>
+    <string name="collecting_forecast_and_soil">Collecting forecast and latest soil analysis...</string>
+    <string name="weather_could_not_be_loaded">Weather could not be loaded right now.</string>
+    <string name="weather_loaded_no_soil">Weather loaded, but no saved soil record was found.</string>
+    <string name="guidance_updated">Guidance updated using the latest field record and 48-hour forecast.</string>
+    <string name="failed_to_refresh_soil_record">Failed to refresh the latest soil record.</string>
+    <string name="load_soil_data_first">Load soil data first so the report uses current inputs</string>
+    <string name="user_not_logged_in">User not logged in</string>
+    <string name="user_document_not_found">User document not found</string>
+    <string name="unknown">Unknown</string>
+    <string name="pdf_generated_successfully">PDF generated successfully</string>
+    <string name="pdf_generation_failed">PDF generation failed</string>
+    <string name="failed_to_generate_report">Failed to generate report</string>
+    <string name="field_report_center">Field Report Center</string>
+    <string name="field_report_center_desc">Weather, fertilizer timing, crop fit, and PDF export in one place.</string>
+    <string name="refresh_guidance">Refresh Guidance</string>
+    <string name="generate_pdf">Generate PDF</string>
+    <string name="weather_outlook_48h">48-Hour Weather Outlook</string>
+    <string name="no_weather_snapshot">No weather snapshot loaded yet.</string>
+    <string name="condition">Condition</string>
+    <string name="humidity">Humidity</string>
+    <string name="rain">Rain</string>
+    <string name="rain_chance">Rain Chance</string>
+    <string name="wind">Wind</string>
+    <string name="range_24h">24h Range</string>
+    <string name="risk">Risk</string>
+    <string name="window">Window</string>
+    <string name="wet">Wet</string>
+    <string name="stable">Stable</string>
+    <string name="weather_based_crop_guidance">Weather-Based Crop Guidance</string>
+    <string name="refresh_weather_prompt">Refresh the weather to generate field-specific crop guidance.</string>
+    <string name="best_fit_crops">Best fit crops</string>
+    <string name="use_caution_with">Use caution with</string>
+    <string name="latest_soil_snapshot">Latest Soil Snapshot</string>
+    <string name="no_soil_record_found">No soil record found yet.</string>
+    <string name="soil_type_value">Soil type: %1$s</string>
+    <string name="crop_and_fertilizer_guidance">Crop and Fertilizer Guidance</string>
+    <string name="refresh_guidance_for_recommendations">Refresh guidance to generate crop recommendations.</string>
+    <string name="crop_score">"%1$s • %2$d%%"</string>
+    <string name="recommendation_summary">"%1$s • ML confidence %2$d%%"</string>
+    <string name="location_unavailable">Location unavailable</string>
+
+    <string name="npk_history_title">KrishiSetu NPK History</string>
+    <string name="upload_to_firebase">Upload To Firebase</string>
+    <string name="view_soil_health_report">View Soil Health Report</string>
+    <string name="sample_label">Sample %1$d</string>
+    <string name="sample_values">N: %1$.2f   P: %2$.2f   K: %3$.2f</string>
+    <string name="average_values_title">AVERAGE VALUES</string>
+    <string name="avg_n">Avg N: %1$.2f</string>
+    <string name="avg_p">Avg P: %1$.2f</string>
+    <string name="avg_k">Avg K: %1$.2f</string>
+    <string name="no_samples_available">No samples available.</string>
+    <string name="no_data_to_upload">No data to upload</string>
+    <string name="upload_success_local_cleared">Uploaded successfully &amp; local data cleared</string>
+    <string name="upload_failed">Upload failed: %1$s</string>
+
+    <string name="soil_health_report_title">Soil Health Report</string>
+    <string name="soil_health_average_values">Average Values:</string>
+    <string name="soil_health_score">Soil Health Score:</string>
+    <string name="soil_health_status">Status: %1$s</string>
+    <string name="soil_health_reference_ranges">Reference Ideal Ranges:</string>
+    <string name="soil_health_report_body">%1$s
+N: %2$.2f
+P: %3$.2f
+K: %4$.2f
+
+%5$s
+%6$d / 100
+
+%7$s
+
+----------------------------
+%8$s
+Nitrogen: 40 - 80
+Phosphorus: 20 - 40
+Potassium: 20 - 50</string>
+    <string name="soil_health_excellent">Excellent</string>
+    <string name="soil_health_good">Good</string>
+    <string name="soil_health_moderate">Moderate</string>
+    <string name="soil_health_poor">Poor</string>
+</resources>

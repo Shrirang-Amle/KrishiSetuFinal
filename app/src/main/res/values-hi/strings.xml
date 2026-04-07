@@ -1,0 +1,223 @@
+<resources>
+    <string name="app_name">KrishiSetu</string>
+    <string name="login_brand_title">कृषि सेतु</string>
+    <string name="login_brand_subtitle">स्मार्ट खेती साथी</string>
+    <string name="login_welcome_title">फिर से स्वागत है</string>
+    <string name="login_welcome_desc">फील्ड रिपोर्ट संभालें, मौसम आधारित फसल मार्गदर्शन पाएं और हर खेती निर्णय एक ही जगह रखें।</string>
+    <string name="login_hero_image_desc">खेती का चित्र</string>
+    <string name="login_panel_title">आगे बढ़ने के लिए साइन इन करें</string>
+    <string name="login_panel_desc">अपने डैशबोर्ड, मिट्टी रिपोर्ट और व्यक्तिगत खेती सुझाव देखें।</string>
+    <string name="email_label">ईमेल</string>
+    <string name="email_hint">farmer@example.com</string>
+    <string name="password_label">पासवर्ड</string>
+    <string name="password_hint">अपना पासवर्ड दर्ज करें</string>
+    <string name="sign_in">साइन इन</string>
+    <string name="signing_in">साइन इन हो रहा है...</string>
+    <string name="register_link">कृषि सेतु में नए हैं? खाता बनाएं</string>
+    <string name="fields_cannot_be_empty">फ़ील्ड खाली नहीं हो सकते</string>
+    <string name="login_failed">लॉगिन असफल: %1$s</string>
+    <string name="invalid_role">अमान्य भूमिका</string>
+    <string name="error_fetching_role">भूमिका लाने में त्रुटि</string>
+
+    <string name="register_brand_title">किसान पंजीकरण</string>
+    <string name="register_brand_subtitle">अपना स्मार्ट खेती खाता बनाएं</string>
+    <string name="register_welcome_title">अपना खाता बनाएं</string>
+    <string name="register_welcome_desc">एक बार पंजीकरण करें और मिट्टी विश्लेषण, मौसम आधारित फसल मार्गदर्शन तथा फील्ड रिपोर्ट कहीं से भी देखें।</string>
+    <string name="register_hero_image_desc">पंजीकरण चित्र</string>
+    <string name="register_panel_title">अपनी किसान प्रोफ़ाइल तैयार करें</string>
+    <string name="register_panel_desc">इन विवरणों का उपयोग हम रिपोर्ट और फसल सुझावों को व्यक्तिगत बनाने के लिए करते हैं।</string>
+    <string name="full_name_label">पूरा नाम</string>
+    <string name="full_name_hint">अपना पूरा नाम दर्ज करें</string>
+    <string name="phone_number_label">फ़ोन नंबर</string>
+    <string name="phone_number_hint">फ़ोन नंबर दर्ज करें</string>
+    <string name="village_label">गांव / स्थान</string>
+    <string name="village_hint">गांव या स्थान दर्ज करें</string>
+    <string name="create_password_hint">पासवर्ड बनाएं</string>
+    <string name="confirm_password_label">पासवर्ड की पुष्टि करें</string>
+    <string name="confirm_password_hint">पासवर्ड दोबारा दर्ज करें</string>
+    <string name="create_account">खाता बनाएं</string>
+    <string name="creating_account">खाता बनाया जा रहा है...</string>
+    <string name="login_link">पहले से खाता है? साइन इन करें</string>
+    <string name="all_fields_required">सभी फ़ील्ड भरना आवश्यक है</string>
+    <string name="password_min_length">पासवर्ड कम से कम 6 अक्षरों का होना चाहिए</string>
+    <string name="passwords_do_not_match">पासवर्ड मेल नहीं खाते</string>
+    <string name="registered_successfully">सफलतापूर्वक पंजीकरण हुआ</string>
+    <string name="firestore_error">फायरस्टोर त्रुटि: %1$s</string>
+    <string name="auth_error">ऑथ त्रुटि: %1$s</string>
+
+    <string name="admin_dashboard_title">एडमिन डैशबोर्ड</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="welcome_user">स्वागत है उपयोगकर्ता</string>
+    <string name="tap_to_view_soil_records">मिट्टी रिकॉर्ड देखने के लिए टैप करें</string>
+    <string name="farmer_soil_records">किसान मिट्टी रिकॉर्ड</string>
+    <string name="unknown_farmer">अज्ञात किसान</string>
+
+    <string name="language_label">भाषा</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="language_dialog_title">भाषा चुनें</string>
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_marathi">मराठी</string>
+
+    <string name="status_not_checked_yet">अभी जांच नहीं हुई</string>
+    <string name="status_checking_connection">कनेक्शन जांचा जा रहा है...</string>
+    <string name="status_connected_successfully">सफलतापूर्वक कनेक्ट हो गया!</string>
+    <string name="status_not_connected_wifi">KrishiSetu Wi-Fi से कनेक्ट नहीं है।</string>
+    <string name="welcome_title">KrishiSetu</string>
+    <string name="welcome_desc">अपने फील्ड डिवाइस को कनेक्ट करें, लाइव मिट्टी मान प्राप्त करें और उन्हें उपयोगी फसल मार्गदर्शन में बदलें।</string>
+    <string name="welcome_setup_desc">Wi-Fi में \'KrishiSetu-Setup\' से जुड़ें। अगर रिपोर्ट स्क्रीन पर लाइव मौसम चाहिए तो मोबाइल डेटा भी चालू रखें।</string>
+    <string name="open_wifi_settings">Wi-Fi सेटिंग खोलें</string>
+    <string name="checking">जांच हो रही है...</string>
+    <string name="verify_connection">कनेक्शन जांचें</string>
+
+    <string name="device_network_setup">डिवाइस नेटवर्क सेटअप</string>
+    <string name="device_network_setup_desc">उस हॉटस्पॉट का नाम और पासवर्ड दर्ज करें जिससे KrishiSetu डिवाइस को जुड़ना है।</string>
+    <string name="ssid_label">SSID</string>
+    <string name="submitting">सबमिट हो रहा है...</string>
+    <string name="save_and_connect">सहेजें और कनेक्ट करें</string>
+    <string name="status_checking_device_status">डिवाइस स्थिति जांची जा रही है...</string>
+    <string name="status_device_already_connected">डिवाइस पहले से जुड़ा है, डैशबोर्ड खोला जा रहा है।</string>
+    <string name="status_submitting_credentials">क्रेडेंशियल भेजे जा रहे हैं...</string>
+    <string name="status_device_returned">डिवाइस ने %1$d लौटाया: %2$s</string>
+    <string name="status_device_joined_hotspot">डिवाइस हॉटस्पॉट से जुड़ गया! IP: %1$s</string>
+    <string name="status_device_joining_hotspot">डिवाइस हॉटस्पॉट से जुड़ रहा है...</string>
+    <string name="status_device_not_joined">डिवाइस अभी नहीं जुड़ा। फिर से प्रयास हो रहा है...</string>
+    <string name="status_waiting_for_device">डिवाइस की प्रतीक्षा... (%1$s)</string>
+    <string name="status_no_response">कोई प्रतिक्रिया नहीं</string>
+    <string name="status_connected_opening_dashboard">कनेक्ट हो गया, डैशबोर्ड खोला जा रहा है।</string>
+    <string name="status_connection_timeout">कनेक्शन टाइमआउट या असफल।</string>
+    <string name="status_error">त्रुटि: %1$s</string>
+
+    <string name="dashboard_title">KrishiSetu डैशबोर्ड</string>
+    <string name="dashboard_subtitle">लाइव सेंसर मान, मिट्टी की व्याख्या और फसल सुझाव एक ही फील्ड-व्यू में।</string>
+    <string name="weather_report">मौसम और रिपोर्ट</string>
+    <string name="back">वापस</string>
+    <string name="device_status">डिवाइस स्थिति: %1$s</string>
+    <string name="status_connecting">कनेक्ट हो रहा है...</string>
+    <string name="status_connected_esp">ESP से कनेक्टेड</string>
+    <string name="soil_moisture">मिट्टी नमी</string>
+    <string name="soil_temperature">मिट्टी तापमान</string>
+    <string name="last_sensor_update">अंतिम सेंसर अपडेट: %1$s</string>
+    <string name="soil_color_analysis_title">मिट्टी रंग विश्लेषण</string>
+    <string name="soil_color_analysis_desc">मिट्टी के स्वरूप और डेटा-सेट मिट्टी प्रकार को पहचानने के लिए फोटो अपलोड करें।</string>
+    <string name="soil_image_desc">मिट्टी चित्र</string>
+    <string name="analyzing">विश्लेषण हो रहा है...</string>
+    <string name="analyze_soil">मिट्टी विश्लेषित करें</string>
+    <string name="clear">साफ़ करें</string>
+    <string name="invalid_image">अमान्य चित्र</string>
+    <string name="upload_soil_photo_only">कृपया केवल मिट्टी की फोटो अपलोड करें</string>
+    <string name="analysis_failed">विश्लेषण असफल</string>
+    <string name="unknown_label">अज्ञात</string>
+    <string name="predicted_color">अनुमानित रंग</string>
+    <string name="color_confidence">रंग विश्वास</string>
+    <string name="dataset_soil_type">डेटासेट मिट्टी प्रकार</string>
+    <string name="type_confidence">प्रकार विश्वास</string>
+    <string name="upload_soil_image">मिट्टी चित्र अपलोड करें</string>
+    <string name="npk_crop_title">NPK और फसल सुझाव</string>
+    <string name="npk_crop_desc">चरण 1: तापमान, नमी और pH से NPK का अनुमान लगाएं। चरण 2: दिख रहे NPK मानों से फसलें सुझाएं।</string>
+    <string name="temp_short">ताप</string>
+    <string name="moisture_short">नमी</string>
+    <string name="ph_short">pH</string>
+    <string name="predict_npk">NPK अनुमानित करें</string>
+    <string name="recommend_crops">फसलें सुझाएं</string>
+    <string name="predict_npk_first">फसल सुझावों के लिए पहले NPK अनुमानित करें।</string>
+    <string name="crop_recommendation_ready">फसल सुझाव तैयार है।</string>
+    <string name="crop_recommendation_ready_sign_in">फसल सुझाव तैयार है। इस रिकॉर्ड को Firebase पर सिंक करने के लिए साइन इन करें।</string>
+    <string name="crop_recommendation_ready_saved">फसल सुझाव तैयार है और Firebase में सहेजा गया है।</string>
+    <string name="crop_recommendation_sync_failed">फसल सुझाव तैयार है, लेकिन Firebase सिंक असफल रहा।</string>
+    <string name="npk_model_not_available">इस बिल्ड में NPK मॉडल उपलब्ध नहीं है।</string>
+    <string name="npk_prediction_failed">NPK अनुमान असफल रहा। कृपया फिर प्रयास करें।</string>
+    <string name="run_prediction_to_generate_crop_guidance">फसल मार्गदर्शन पाने के लिए पहले अनुमान चलाएं।</string>
+    <string name="ph_paper_analysis_title">pH पेपर विश्लेषण</string>
+    <string name="ph_paper_analysis_desc">मिट्टी का pH जानने और फसल चयन सुधारने के लिए क्रॉप की गई pH स्ट्रिप इमेज अपलोड करें।</string>
+    <string name="selected_image_desc">चयनित चित्र</string>
+    <string name="analyze_ph">pH विश्लेषित करें</string>
+    <string name="error_analyzing_image">चित्र विश्लेषण त्रुटि: %1$s</string>
+    <string name="invalid_ph_image">अमान्य चित्र - कृपया केवल pH स्ट्रिप फोटो अपलोड करें</string>
+    <string name="estimated_ph">अनुमानित pH: %1$.1f</string>
+    <string name="soil_reaction">मिट्टी प्रतिक्रिया: %1$s</string>
+    <string name="acidic_to_neutral_to_basic">अम्लीय से तटस्थ से क्षारीय</string>
+    <string name="upload_ph_paper_image">pH पेपर इमेज अपलोड करें</string>
+    <string name="view_local_npk_history">लोकल NPK हिस्ट्री देखें</string>
+
+    <string name="location_permission_needed">मौसम मार्गदर्शन के लिए लोकेशन अनुमति आवश्यक है</string>
+    <string name="collecting_forecast_and_soil">पूर्वानुमान और नवीनतम मिट्टी विश्लेषण एकत्र किए जा रहे हैं...</string>
+    <string name="weather_could_not_be_loaded">अभी मौसम लोड नहीं हो सका।</string>
+    <string name="weather_loaded_no_soil">मौसम लोड हो गया, लेकिन कोई सहेजा गया मिट्टी रिकॉर्ड नहीं मिला।</string>
+    <string name="guidance_updated">नवीनतम फील्ड रिकॉर्ड और 48 घंटे के पूर्वानुमान से मार्गदर्शन अपडेट हुआ।</string>
+    <string name="failed_to_refresh_soil_record">नवीनतम मिट्टी रिकॉर्ड रिफ्रेश नहीं हो सका।</string>
+    <string name="load_soil_data_first">पहले मिट्टी डेटा लोड करें ताकि रिपोर्ट वर्तमान इनपुट का उपयोग करे</string>
+    <string name="user_not_logged_in">उपयोगकर्ता लॉग इन नहीं है</string>
+    <string name="user_document_not_found">उपयोगकर्ता दस्तावेज़ नहीं मिला</string>
+    <string name="unknown">अज्ञात</string>
+    <string name="pdf_generated_successfully">PDF सफलतापूर्वक बना</string>
+    <string name="pdf_generation_failed">PDF बनाना असफल रहा</string>
+    <string name="failed_to_generate_report">रिपोर्ट बनाने में विफल</string>
+    <string name="field_report_center">फील्ड रिपोर्ट केंद्र</string>
+    <string name="field_report_center_desc">मौसम, उर्वरक समय, फसल उपयुक्तता और PDF निर्यात एक ही जगह।</string>
+    <string name="refresh_guidance">मार्गदर्शन ताज़ा करें</string>
+    <string name="generate_pdf">PDF बनाएं</string>
+    <string name="weather_outlook_48h">48 घंटे का मौसम पूर्वानुमान</string>
+    <string name="no_weather_snapshot">अभी तक मौसम स्नैपशॉट लोड नहीं हुआ।</string>
+    <string name="condition">स्थिति</string>
+    <string name="humidity">नमी</string>
+    <string name="rain">बारिश</string>
+    <string name="rain_chance">बारिश संभावना</string>
+    <string name="wind">हवा</string>
+    <string name="range_24h">24घं रेंज</string>
+    <string name="risk">जोखिम</string>
+    <string name="window">स्थिति</string>
+    <string name="wet">गीला</string>
+    <string name="stable">स्थिर</string>
+    <string name="weather_based_crop_guidance">मौसम आधारित फसल मार्गदर्शन</string>
+    <string name="refresh_weather_prompt">फील्ड-विशिष्ट फसल मार्गदर्शन के लिए मौसम रिफ्रेश करें।</string>
+    <string name="best_fit_crops">सबसे उपयुक्त फसलें</string>
+    <string name="use_caution_with">सावधानी रखें</string>
+    <string name="latest_soil_snapshot">नवीनतम मिट्टी स्नैपशॉट</string>
+    <string name="no_soil_record_found">अभी तक कोई मिट्टी रिकॉर्ड नहीं मिला।</string>
+    <string name="soil_type_value">मिट्टी प्रकार: %1$s</string>
+    <string name="crop_and_fertilizer_guidance">फसल और उर्वरक मार्गदर्शन</string>
+    <string name="refresh_guidance_for_recommendations">फसल सुझाव पाने के लिए मार्गदर्शन रिफ्रेश करें।</string>
+    <string name="crop_score">%1$s • %2$d%%</string>
+    <string name="recommendation_summary">%1$s • ML confidence %2$d%%</string>
+    <string name="location_unavailable">लोकेशन उपलब्ध नहीं है</string>
+
+    <string name="npk_history_title">KrishiSetu NPK हिस्ट्री</string>
+    <string name="upload_to_firebase">Firebase पर अपलोड करें</string>
+    <string name="view_soil_health_report">मिट्टी स्वास्थ्य रिपोर्ट देखें</string>
+    <string name="sample_label">नमूना %1$d</string>
+    <string name="sample_values">N: %1$.2f   P: %2$.2f   K: %3$.2f</string>
+    <string name="average_values_title">औसत मान</string>
+    <string name="avg_n">औसत N: %1$.2f</string>
+    <string name="avg_p">औसत P: %1$.2f</string>
+    <string name="avg_k">औसत K: %1$.2f</string>
+    <string name="no_samples_available">कोई नमूना उपलब्ध नहीं है।</string>
+    <string name="no_data_to_upload">अपलोड करने के लिए डेटा नहीं है</string>
+    <string name="upload_success_local_cleared">सफलतापूर्वक अपलोड हुआ और लोकल डेटा साफ़ किया गया</string>
+    <string name="upload_failed">अपलोड असफल: %1$s</string>
+
+    <string name="soil_health_report_title">मिट्टी स्वास्थ्य रिपोर्ट</string>
+    <string name="soil_health_average_values">औसत मान:</string>
+    <string name="soil_health_score">मिट्टी स्वास्थ्य स्कोर:</string>
+    <string name="soil_health_status">स्थिति: %1$s</string>
+    <string name="soil_health_reference_ranges">संदर्भ आदर्श सीमा:</string>
+    <string name="soil_health_report_body">%1$s
+N: %2$.2f
+P: %3$.2f
+K: %4$.2f
+
+%5$s
+%6$d / 100
+
+%7$s
+
+----------------------------
+%8$s
+Nitrogen: 40 - 80
+Phosphorus: 20 - 40
+Potassium: 20 - 50</string>
+    <string name="soil_health_excellent">उत्कृष्ट</string>
+    <string name="soil_health_good">अच्छा</string>
+    <string name="soil_health_moderate">मध्यम</string>
+    <string name="soil_health_poor">कमज़ोर</string>
+</resources>
